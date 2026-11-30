@@ -39,9 +39,18 @@
 			"role": "Full Stack Developer",
 			"period": "2021 – 2022",
 			"description": "Built and maintained an online store with automated e-book delivery for a small fitness business (Next.js, AWS Lambda, Stripe)."
+		},
+		"microsoft": {
+			"name": "Microsoft",
+			"role": "Intern",
+			"period": "06/2019 – 07/2019",
+			"description": "A one-month internship at the Warsaw office, won in a competition."
 		}
 	},
 	"projects": {
+		"groundShift": {
+			"description": "Winner of the Polish stage of the 12th CASSINI Hackathon (EU Space for Peace & Resilience), November 2026. GroundShift checks over a million European assets, such as substations, bridges, rail lines, pipelines and dams, against Copernicus EGMS ground-motion data from Sentinel-1 radar. It sets aside motion with a known cause, like mining, and lists the sites where the ground moves for no known reason, with a trend projection for each. In a backtest it found the slope that closed Italy's A14 motorway in April 2026 accelerating 27 months earlier. In a team of three, I built the whole product during the hackathon: the data pipeline, the FastAPI backend and the React map."
+		},
 		"wolfUiNext": {
 			"description": "A drop-in replacement for the launcher of the Wolf game-streaming server, written in Rust with Dioxus. It talks to Wolf over a Unix socket using API types generated from Wolf's OpenAPI schema, works with a gamepad, keyboard, mouse or touch, and ships as Debian and Fedora container images built in GitHub Actions."
 		},

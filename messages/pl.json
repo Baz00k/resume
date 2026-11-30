@@ -39,9 +39,18 @@
 			"role": "Full Stack Developer",
 			"period": "2021 – 2022",
 			"description": "Budowa i utrzymanie sklepu internetowego z automatyczną wysyłką e-booków dla małej firmy fitness (Next.js, AWS Lambda, Stripe)."
+		},
+		"microsoft": {
+			"name": "Microsoft",
+			"role": "Stażysta",
+			"period": "06/2019 – 07/2019",
+			"description": "Miesięczny staż w warszawskim biurze, wygrany w konkursie."
 		}
 	},
 	"projects": {
+		"groundShift": {
+			"description": "Zwycięzca polskiego etapu 12. edycji CASSINI Hackathon (EU Space for Peace & Resilience), listopad 2026. GroundShift sprawdza ponad milion obiektów w Europie, takich jak podstacje, mosty, linie kolejowe, rurociągi i zapory, na tle danych o ruchach gruntu Copernicus EGMS z radaru Sentinel-1. Odsiewa ruch o znanej przyczynie, np. górnictwo, i wskazuje miejsca, w których grunt przesuwa się bez wyjaśnienia, wraz z projekcją trendu dla każdego z nich. W teście wstecznym wykrył przyspieszanie zbocza, które w kwietniu 2026 roku zamknęło włoską autostradę A14, 27 miesięcy wcześniej. W trzyosobowym zespole zbudowałem cały produkt w trakcie hackathonu: przetwarzanie danych, backend w FastAPI i mapę w React."
+		},
 		"wolfUiNext": {
 			"description": "Bezpośredni zamiennik launchera serwera do streamingu gier Wolf, napisany w Rust z użyciem Dioxus. Z serwerem Wolf komunikuje się przez Unix socket, korzystając z typów API generowanych z jego schematu OpenAPI. Można nim sterować padem, klawiaturą, myszą lub dotykiem, a obrazy kontenerów w wariantach Debian i Fedora buduje GitHub Actions."
 		},
