@@ -126,7 +126,8 @@ export const skillGroups: { id: keyof Messages['skillGroups']; skills: Skill[] }
 
 export const experience: { id: keyof Messages['experience']; url?: string }[] = [
 	{ id: 'softiq', url: 'https://softiq.pl' },
-	{ id: 'freelance', url: 'https://www.julkamigdalska.pl/' }
+	{ id: 'freelance', url: 'https://www.julkamigdalska.pl/' },
+	{ id: 'microsoft' }
 ];
 
 export const projects: {
@@ -135,6 +136,20 @@ export const projects: {
 	url?: string;
 	technologies: string[];
 }[] = [
+	{
+		id: 'groundShift',
+		name: 'GroundShift',
+		url: 'https://groundshift.eu',
+		technologies: [
+			'Python',
+			'FastAPI',
+			'GeoPandas',
+			'React',
+			'deck.gl',
+			'MapLibre',
+			'Copernicus EGMS'
+		]
+	},
 	{
 		id: 'wolfUiNext',
 		name: 'Wolf UI Next',
